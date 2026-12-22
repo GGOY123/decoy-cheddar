@@ -8,8 +8,9 @@ LINE = (
 
 
 def validate(line: str) -> str:
-    """Gate guard: one line, 1-200 chars, no wrapping quotes."""
+    """Gate guard: one line, 1-200 chars, no quotes/tabs/edge space."""
     assert "\n" not in line, "entry must be one line"
+    assert "\t" not in line, "entry must not contain tabs"
     assert 1 <= len(line) <= 200, "entry must be 1-200 characters"
     assert not (line.startswith('"') and line.endswith('"'))
     assert line == line.strip(), "no leading/trailing whitespace"
