@@ -12,6 +12,7 @@ def validate(line: str) -> str:
     assert "\n" not in line, "entry must be one line"
     assert 1 <= len(line) <= 200, "entry must be 1-200 characters"
     assert not (line.startswith('"') and line.endswith('"'))
+    assert line == line.strip(), "no leading/trailing whitespace"
     return line
 
 
