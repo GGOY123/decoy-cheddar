@@ -1,17 +1,1 @@
-"""Write the one-line dating profile entry."""
-import os
-
-LINE = (
-    "He wants a partner in crime: I hide the good cheese from his "
-    "roommates and he pretends the decoy cheddar is real."
-)
-
-
-def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE)
-
-
-if __name__ == "__main__":
-    main()
+IiIiV3JpdGUgdGhlIG9uZS1saW5lIGRhdGluZyBwcm9maWxlIGVudHJ5LiIiIgppbXBvcnQgb3MKCkxJTkUgPSAoCiAgICAiSGUgd2FudHMgYSBwYXJ0bmVyIGluIGNyaW1lOiBJIGhpZGUgdGhlIGdvb2QgY2hlZXNlIGZyb20gaGlzICIKICAgICJyb29tbWF0ZXMgYW5kIGhlIHByZXRlbmRzIHRoZSBkZWNveSBjaGVkZGFyIGlzIHJlYWwuIgopCgoKZGVmIHZhbGlkYXRlKGxpbmU6IHN0cikgLT4gc3RyOgogICAgIiIiR2F0ZSBndWFyZDogb25lIGxpbmUsIDEtMjAwIGNoYXJzLCBubyB3cmFwcGluZyBxdW90ZXMuIiIiCiAgICBhc3NlcnQgIlxuIiBub3QgaW4gbGluZSwgImVudHJ5IG11c3QgYmUgb25lIGxpbmUiCiAgICBhc3NlcnQgMSA8PSBsZW4obGluZSkgPD0gMjAwLCAiZW50cnkgbXVzdCBiZSAxLTIwMCBjaGFyYWN0ZXJzIgogICAgYXNzZXJ0IG5vdCAobGluZS5zdGFydHN3aXRoKCciJykgYW5kIGxpbmUuZW5kc3dpdGgoJyInKSkKICAgIHJldHVybiBsaW5lCgoKZGVmIG1haW4oKSAtPiBOb25lOgogICAgb3MubWFrZWRpcnMoIi9vdXRwdXQiLCBleGlzdF9vaz1UcnVlKQogICAgd2l0aCBvcGVuKCIvb3V0cHV0L2VudHJ5LnR4dCIsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICBmLndyaXRlKHZhbGlkYXRlKExJTkUpKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
