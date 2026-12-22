@@ -2,8 +2,8 @@
 import os
 
 LINE = (
-    "He wants a partner in crime: I hide the good cheese from his "
-    "roommates and he pretends the decoy cheddar is real."
+    "He wants a long-term relationship: the kimchi in my back "
+    "corner is older than his last three."
 )
 
 
